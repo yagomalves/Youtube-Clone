@@ -1,12 +1,23 @@
-# React + Vite
+# 🎬 YouTube Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Clone do YouTube desenvolvido em **React**, consumindo dados diretamente da **YouTube Data API**.  
+Projeto inspirado e desenvolvido com base no tutorial do canal [GreatStack](https://www.youtube.com/@GreatStackDev).
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tecnologias utilizadas
+- ⚛️ **React.js** – criação da interface
+- 🎨 **CSS** – estilização
+- 🌐 **YouTube Data API v3** – consumo de dados (vídeos, canais, pesquisas)
+- 📦 **Axios/Fetch API** – requisições HTTP
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📌 Funcionalidades
+- 🔍 Pesquisar vídeos
+- ▶️ Reproduzir vídeos
+- 📺 Exibir vídeos relacionados
+- 👤 Exibir informações do canal
+- 📱 Layout responsivo
+
+  <img width="1249" height="649" alt="vidTube01" src="https://github.com/user-attachments/assets/809337e0-1452-4250-8efb-c1f698413151" />
